@@ -1,7 +1,7 @@
 #!/bin/bash
 # To install tzdata noninteractive
 export DEBIAN_FRONTEND=noninteractive
-export tgz_name="glftpd-LNX-2.16_3.6.0_x64"
+export tgz_name="glftpd-LNX-2.17_4.0.3_x64"
 
 # Install necessary packages
 apt-get update
@@ -15,7 +15,7 @@ cd /root
 wget https://glftpd.io/files/${tgz_name}.tgz
 tar xzvf ${tgz_name}.tgz
 rm ${tgz_name}.tgz
-cd ${tgz_name}
+cd glftpd*
 { echo; echo n; echo n; echo; echo; echo; echo x; echo n; echo /ftp-data; echo; echo; echo; } | ./installgl.sh
 # ^ bug on line 1251, //ftp-data
 

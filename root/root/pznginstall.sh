@@ -1,6 +1,6 @@
 #!/bin/bash
 cd /root
-wget https://github.com/pzs-ng/pzs-ng/archive/master.zip
+wget https://github.com/glftpd/pzs-ng/archive/master.zip
 unzip master.zip -d /glftpd/ftp-data/
 rm master.zip
 cd /glftpd/ftp-data/pzs-ng-master
